@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Happy Birthday Yashu 💖</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Comic Sans MS', cursive;
+        }
+
+        body {
+            background: linear-gradient(135deg, #ff69b4, #ff1493, #ff8c00);
+            min-height: 100vh;
+            overflow-x: hidden;
+            color: white;
+            text-align: center;
+        }
+
+        /* Sparkles */
+
+        .sparkle {
+            position: fixed;
+            width: 5px;
+            height: 5px;
+            background: white;
+            border-radius: 50%;
+            animation: spark 3s infinite;
+        }
+
+        @keyframes spark {
+            0% {
+                transform: translateY(0) scale(1);
+            }
+
+            100% {
+                transform: translateY(100vh) scale(0);
+            }
+        }
+
+
+        /* Hearts */
+
+        .heart {
+            position: fixed;
+            color: pink;
+            font-size: 30px;
+            animation: heart 6s linear infinite;
+        }
+
+        @keyframes heart {
+            from {
+                transform: translateY(100vh);
+                opacity: 1;
+            }
+
+            to {
+                transform: translateY(-10vh);
+                opacity: 0;
+            }
+        }
+
+
+        .container {
+            padding: 30px;
+        }
+
+
+        h1 {
+            font-size: 55px;
+            color: white;
+            text-shadow:
+                0 0 10px pink,
+                0 0 20px orange;
+        }
+
+
+        .card {
+            background: rgba(255, 255, 255, .2);
+            border-radius: 25px;
+            padding: 25px;
+            margin: 30px auto;
+            width: 90%;
+            max-width: 700px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 0 30px pink;
+        }
+
+
+        /* Cake */
+
+        .cake {
+            font-size: 100px;
+            animation: bounce 1s infinite alternate;
+        }
+
+        @keyframes bounce {
+            to {
+                transform: translateY(-20px);
+            }
+        }
+
+
+        /* Characters */
+
+        .character {
+            font-size: 100px;
+            animation: move 2s infinite alternate;
+        }
+
+        @keyframes move {
+            to {
+                transform: rotate(10deg);
+            }
+        }
+
+
+        /* Gifts */
+
+        .gift {
+            font-size: 70px;
+            cursor: pointer;
+            margin: 20px;
+            display: inline-block;
+            transition: .5s;
+        }
+
+        .gift:hover {
+            transform: scale(1.3) rotate(10deg);
+        }
+
+
+        /* Button */
+
+        button {
+            background: #ff1493;
+            border: none;
+            padding: 15px 25px;
+            border-radius: 30px;
+            color: white;
+            font-size: 20px;
+            cursor: pointer;
+            box-shadow: 0 0 20px white;
+        }
+
+
+        /* Letter */
+
+        .letter {
+            display: none;
+            background: white;
+            color: #ff1493;
+            padding: 25px;
+            border-radius: 20px;
+            font-size: 22px;
+        }
+
+
+        .gamebox {
+            background: white;
+            color: #ff1493;
+            padding: 20px;
+            border-radius: 20px;
+        }
+
+
+        #heartGame {
+            font-size: 40px;
+            cursor: pointer;
+        }
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <div class="container">
+
+        <h1>
+            🎂 Happy Birthday My Bestie Yashu 💖
+        </h1>
+
+
+        <div class="card">
+
+            <div class="cake">
+                🎂
+            </div>
+
+
+            <h2>
+                Happy Birthday Yashu 🥳✨
+            </h2>
+
+            <p>
+                నా life లోకి వచ్చిన most precious person నువ్వే 💕
+                <br>
+                Nee smile always like a sunshine 🌞
+                <br>
+                Stay happy, stay cute and keep shining my bestie ✨
+            </p>
+
+
+        </div>
+
+
+
+        <div class="card">
+
+            <h2>Our Cute Birthday Family 🥰</h2>
+
+            <div class="character">
+                🧸 🐰 🐼
+            </div>
+
+            <p>
+                Teddy says: "Yashu you are special" 🧸💖
+                <br>
+                Bunny says: "Keep smiling cutie rabbit girl" 🐰
+                <br>
+                Panda says: "More happiness loading..." 🐼
+            </p>
+
+
+        </div>
+
+
+
+
+
+        <div class="card">
+
+            <h2>
+                🎁 Open Your Surprises 🎁
+            </h2>
+
+
+            <div class="gift" onclick="gift1()">
+                🎁
+            </div>
+
+            <div class="gift" onclick="gift2()">
+                🎁
+            </div>
+
+            <div class="gift" onclick="gift3()">
+                🎁
+            </div>
+
+
+            <h3 id="giftmsg"></h3>
+
+        </div>
+
+
+
+
+
+        <div class="card">
+
+            <h2>
+                💌 Special Letter For Yashu
+            </h2>
+
+
+            <button onclick="openLetter()">
+                Open Love Letter 💖
+            </button>
+
+
+            <div class="letter" id="letter">
+
+                <p>
+
+                    Dear Yashu 💕,
+
+                    <br><br>
+
+                    Nuvvu naa bestie kaadu...
+                    naa happiness lo oka beautiful part ✨
+
+                    Nee friendship oka magical gift 🎁
+
+                    Nee smile eppudu ilaage undali 😊
+
+                    Life lo enni changes vachina,
+                    mana bond always special ga untundi 💖
+
+                    Once again...
+
+                    Happiest Birthday Yashu 🎂✨
+
+                    With lots of love ❤️
+
+                </p>
+
+            </div>
+
+        </div>
+
+
+
+
+
+
+
+        <div class="card gamebox">
+
+            <h2>
+                🎮 Heart Catch Game
+            </h2>
+
+            <p>
+                Click the heart before it disappears 💖
+            </p>
+
+
+            <div id="heartGame" onclick="score()">
+                ❤️
+            </div>
+
+
+            <h3>
+                Score:
+                <span id="score">
+                    0
+                </span>
+            </h3>
+
+
+        </div>
+
+
+
+    </div>
+
+
+
+
+    <script>
+
+
+        // Gifts
+
+        function gift1() {
+            document.getElementById("giftmsg").innerHTML =
+                "🎀 Surprise Gift: A beautiful friendship forever 💖";
+        }
+
+        function gift2() {
+            document.getElementById("giftmsg").innerHTML =
+                "🌹 Surprise Gift: Unlimited smiles and happiness ✨";
+        }
+
+
+        function gift3() {
+            document.getElementById("giftmsg").innerHTML =
+                "🧸 Surprise Gift: Cute Teddy Hug for Yashu 🤗";
+        }
+
+
+
+        // Letter
+
+        function openLetter() {
+            document.getElementById("letter").style.display = "block";
+        }
+
+
+
+        // Hearts
+
+        setInterval(() => {
+
+            let h = document.createElement("div");
+
+            h.className = "heart";
+
+            h.innerHTML = "💖";
+
+            h.style.left = Math.random() * 100 + "%";
+
+            h.style.animationDuration =
+                (3 + Math.random() * 5) + "s";
+
+            document.body.appendChild(h);
+
+
+            setTimeout(() => {
+                h.remove();
+            }, 7000);
+
+
+        }, 500);
+
+
+
+
+        // Sparkles
+
+        for (let i = 0; i < 80; i++) {
+
+            let s = document.createElement("div");
+
+            s.className = "sparkle";
+
+            s.style.left = Math.random() * 100 + "%";
+
+            s.style.top = Math.random() * 100 + "%";
+
+            s.style.animationDelay = Math.random() * 3 + "s";
+
+            document.body.appendChild(s);
+
+        }
+
+
+
+
+        // Game
+
+        let points = 0;
+
+
+        function score() {
+
+            points++;
+
+            document.getElementById("score").innerHTML = points;
+
+
+            let heart = document.getElementById("heartGame");
+
+            heart.style.marginLeft =
+                Math.random() * 200 + "px";
+
+            heart.style.marginTop =
+                Math.random() * 100 + "px";
+
+
+            if (points == 10) {
+
+                alert("🎉 Yashu won the Birthday Game 💖");
+
+            }
+
+        }
+
+
+
+    </script>
+
+
+</body>
+
+</html>
